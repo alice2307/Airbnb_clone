@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Airbnb Clone
 
 A full-stack web application that replicates core Airbnb functionality, built with Node.js, Express, MongoDB, and EJS templating engine.
@@ -116,3 +117,7 @@ The application uses Tailwind CSS for styling with a custom configuration. The C
 - **Database**: MongoDB with connection string in `app.js`
 - **Session Secret**: Configured in the session middleware
 
+=======
+# Airbnb_clone
+adding the project
+>>>>>>> 99b843b79741e1a68a8355f41ed59cebd76b703f
